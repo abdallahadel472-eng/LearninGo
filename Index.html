@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learning-Go</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #f0f4f8, #d9e2ec);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        min-height: 100vh;
+    }
+    h1 {
+        color: #0b3d91;
+        margin-bottom: 20px;
+        font-size: 3rem;
+    }
+    .buttons-container, .games-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+        margin-bottom: 30px;
+    }
+    button {
+        padding: 12px 25px;
+        border-radius: 25px;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+        color: white;
+        transition: transform 0.2s, background-color 0.3s;
+    }
+    .tech-btn { background-color: #0b3d91; }
+    .tech-btn:hover { background-color: #0853c7; transform: scale(1.05); }
+    .game-btn { background-color: #f57c00; }
+    .game-btn:hover { background-color: #fb8c00; transform: scale(1.05); }
+    footer {
+        margin-top: auto;
+        font-size: 0.9rem;
+        color: #555;
+    }
+</style>
+</head>
+<body>
+
+<h1>Learning-Go</h1>
+
+<!-- Buttons for techs -->
+<div class="buttons-container" id="buttonsContainer"></div>
+
+<h2 style="color:#0b3d91;">Mini Coding Games</h2>
+<div class="games-container" id="gamesContainer"></div>
+
+<footer>
+    Simple demo project to showcase web development skills
+</footer>
+
+<script>
+// Tech buttons
+const techs = ["Python", "JavaScript", "Java", "C++", "C#",
+               "HTML/CSS", "SQL", "Cybersecurity", "Data Science",
+               "Machine Learning", "Networking", "Flutter", "Dart"];
+const buttonsContainer = document.getElementById('buttonsContainer');
+techs.forEach(tech => {
+    const btn = document.createElement('button');
+    btn.className = 'tech-btn';
+    btn.textContent = tech;
+    btn.addEventListener('click', () => alert(`You clicked ${tech}! Welcome! 🚀`));
+    buttonsContainer.appendChild(btn);
+});
+
+// Mini games (simple alerts)
+const games = ["Python Game", "HTML Challenge", "JS Fun", "Cybersecurity Quiz"];
+const gamesContainer = document.getElementById('gamesContainer');
+games.forEach(game => {
+    const btn = document.createElement('button');
+    btn.className = 'game-btn';
+    btn.textContent = game;
+    btn.addEventListener('click', () => alert(`${game} clicked! Have fun! 🎮`));
+    gamesContainer.appendChild(btn);
+});
+</script>
+
+</body>
+</html>
